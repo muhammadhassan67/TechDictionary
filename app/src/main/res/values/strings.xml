@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tech Dictionary</string>
+
+    <!-- Home Screen -->
+    <string name="app_title">Tech Dictionary</string>
+    <string name="app_subtitle">Programming \u0648 Technology \u06A9\u06CC \u0622\u0633\u0627\u0646 \u0627\u0631\u062F\u0648 \u0644\u063A\u062A</string>
+    <string name="search_hint">\u0644\u0641\u0638 \u062A\u0644\u0627\u0634 \u06A9\u0631\u06CC\u06BA\u2026</string>
+    <string name="choose_alphabet">\u062D\u0631\u0641 \u0645\u0646\u062A\u062E\u0628 \u06A9\u0631\u06CC\u06BA</string>
+
+    <!-- Word Detail -->
+    <string name="meaning_label">\u0645\u0639\u0646\u06CC</string>
+    <string name="explanation_label">\u062A\u0634\u0631\u06CC\u062D</string>
+    <string name="add_favourite">\u067E\u0633\u0646\u062F\u06CC\u062F\u06C1 \u0645\u06CC\u06BA \u0634\u0627\u0645\u0644 \u06A9\u0631\u06CC\u06BA</string>
+    <string name="remove_favourite">\u067E\u0633\u0646\u062F\u06CC\u062F\u06C1 \u0633\u06D2 \u06C1\u0679\u0627\u0626\u06CC\u06BA</string>
+
+    <!-- Favourites -->
+    <string name="favourites_title">\u067E\u0633\u0646\u062F\u06CC\u062F\u06C1 \u0627\u0644\u0641\u0627\u0638</string>
+    <string name="no_favourites">\u0627\u0628\u06BE\u06CC \u06A9\u0648\u0626\u06CC \u067E\u0633\u0646\u062F\u06CC\u062F\u06C1 \u0644\u0641\u0638 \u0646\u06C1\u06CC\u06BA \u06C1\u06D2</string>
+
+    <!-- Search -->
+    <string name="no_results">\u06A9\u0648\u0626\u06CC \u0646\u062A\u06CC\u062C\u06C1 \u0646\u06C1\u06CC\u06BA \u0645\u0644\u0627</string>
+
+    <!-- Buttons -->
+    <string name="back">Back</string>
+
+</resources>

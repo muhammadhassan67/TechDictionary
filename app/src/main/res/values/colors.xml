@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Theme - Peach Colors -->
+    <color name="peach_light">#FFF0E6</color>
+    <color name="peach">#FFD4B8</color>
+    <color name="peach_medium">#FFB289</color>
+    <color name="peach_dark">#F4845F</color>
+    <color name="peach_deeper">#E8613A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2C2C2C</color>
+    <color name="text_secondary">#6B6B6B</color>
+    <color name="text_hint">#AAAAAA</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="bg_main">#FFF8F4</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_search">#FFF0E6</color>
+
+    <!-- Other -->
+    <color name="divider">#FFE0CC</color>
+    <color name="favourite_active">#FF4444</color>
+    <color name="favourite_inactive">#CCCCCC</color>
+    <color name="shadow">#1A000000</color>
+    <color name="urdu_text_color">#3D1C0A</color>
+
+</resources>

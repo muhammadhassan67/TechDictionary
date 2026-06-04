@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_main">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/peach_dark"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tech Dictionary"
+                android:textColor="@color/text_white"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="پروگرامنگ کی اردو لغت"
+                android:textColor="@color/peach_light"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <!-- Favourites Button -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/btnFavourites"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            app:cardCornerRadius="22dp"
+            app:cardBackgroundColor="@color/peach_medium"
+            app:cardElevation="4dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="♥"
+                android:textSize="20sp"
+                android:textColor="@color/text_white"
+                android:gravity="center" />
+
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+    <!-- Search Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/peach_dark"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="16dp">
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="لفظ تلاش کریں..."
+            style="@style/SearchInput">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/searchInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:inputType="text"
+                android:maxLines="1"
+                android:imeOptions="actionSearch" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+    </LinearLayout>
+
+    <!-- Alphabet Buttons ScrollView -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:background="@color/peach"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <Button android:id="@+id/btnA" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="A" android:padding="0dp"/>
+            <Button android:id="@+id/btnB" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="B" android:padding="0dp"/>
+            <Button android:id="@+id/btnC" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="C" android:padding="0dp"/>
+            <Button android:id="@+id/btnD" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="D" android:padding="0dp"/>
+            <Button android:id="@+id/btnE" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="E" android:padding="0dp"/>
+            <Button android:id="@+id/btnF" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="F" android:padding="0dp"/>
+            <Button android:id="@+id/btnG" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="G" android:padding="0dp"/>
+            <Button android:id="@+id/btnH" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="H" android:padding="0dp"/>
+            <Button android:id="@+id/btnI" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="I" android:padding="0dp"/>
+            <Button android:id="@+id/btnJ" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="J" android:padding="0dp"/>
+            <Button android:id="@+id/btnK" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="K" android:padding="0dp"/>
+            <Button android:id="@+id/btnL" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="L" android:padding="0dp"/>
+            <Button android:id="@+id/btnM" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="M" android:padding="0dp"/>
+            <Button android:id="@+id/btnN" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="N" android:padding="0dp"/>
+            <Button android:id="@+id/btnO" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="O" android:padding="0dp"/>
+            <Button android:id="@+id/btnP" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="P" android:padding="0dp"/>
+            <Button android:id="@+id/btnQ" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="Q" android:padding="0dp"/>
+            <Button android:id="@+id/btnR" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="R" android:padding="0dp"/>
+            <Button android:id="@+id/btnS" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="S" android:padding="0dp"/>
+            <Button android:id="@+id/btnT" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="T" android:padding="0dp"/>
+            <Button android:id="@+id/btnU" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="U" android:padding="0dp"/>
+            <Button android:id="@+id/btnV" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="V" android:padding="0dp"/>
+            <Button android:id="@+id/btnW" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="W" android:padding="0dp"/>
+            <Button android:id="@+id/btnX" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="X" android:padding="0dp"/>
+            <Button android:id="@+id/btnY" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginEnd="4dp" android:text="Y" android:padding="0dp"/>
+            <Button android:id="@+id/btnZ" style="@style/AlphabetButton" android:layout_width="48dp" android:layout_height="48dp" android:text="Z" android:padding="0dp"/>
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+    <!-- Section Title -->
+    <TextView
+        android:id="@+id/sectionTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Alphabet: A (20 words)"
+        android:textColor="@color/peach_deeper"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="8dp" />
+
+    <!-- No Results -->
+    <TextView
+        android:id="@+id/noResultsText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="کوئی نتیجہ نہیں ملا"
+        android:textColor="@color/peach_dark"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="32dp"
+        android:visibility="gone" />
+
+    <!-- Words RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/wordsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:clipToPadding="false" />
+
+</LinearLayout>
